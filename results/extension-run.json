@@ -1,0 +1,42 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- ./environment/.venv/bin/python ./scripts/eval_with_receipt.py (wraps: environment/.venv/bin/python scripts/run.py eval --out results/eval)",
+ "started": "2026-12-02T08:41:33+0530",
+ "finished": "2026-12-02T10:00:11+0530 (last progress line; the process ended without an exit line when its session ended)",
+ "exit_code": null,
+ "failure_kept": true,
+ "failure": "Run ended at 78.6 minutes during uniform seed 4 (iteration 3250 of 10000). 12 of 15 cells finished. results/eval/uniform-seed4.json is a 0-byte file left by the write-once opener and is kept as is; dats-seed4 and uniform_refresh-seed4 never started. The receipt wrapper writes its receipt only at exit, so results/receipts/eval.json.gz does not exist.",
+ "protocol_rule_applied": "PROTOCOL.md Failure handling: stop after the last complete seed when total runtime would exceed 90 minutes; C computed on seeds 0 to 3 and labelled a partial cohort. Seed 4 reported as missing, not replaced.",
+ "outputs": [
+  "results/eval/uniform-seed0.json",
+  "results/eval/dats-seed0.json",
+  "results/eval/uniform_refresh-seed0.json",
+  "results/eval/uniform-seed1.json",
+  "results/eval/dats-seed1.json",
+  "results/eval/uniform_refresh-seed1.json",
+  "results/eval/uniform-seed2.json",
+  "results/eval/dats-seed2.json",
+  "results/eval/uniform_refresh-seed2.json",
+  "results/eval/uniform-seed3.json",
+  "results/eval/dats-seed3.json",
+  "results/eval/uniform_refresh-seed3.json",
+  "results/eval/progress.jsonl",
+  "results/eval-summary.json"
+ ],
+ "failed_outputs": [
+  "results/eval/uniform-seed4.json"
+ ],
+ "analysis_command": "cd . && environment/.venv/bin/python scripts/analyze_eval.py (run 2026-12-05, exit 0, log results/eval-summary.log)",
+ "receipts": 0,
+ "primary": {
+  "C": 1.7101,
+  "C_bootstrap_95": [
+   1.2883,
+   2.8857
+  ],
+  "seeds": 4,
+  "of_planned": 5,
+  "verdict": "inconclusive",
+  "why": "fidelity precondition failed (ratio 1.88 under 2, DATS lower on 4 of 4) and precision floor failed (half-width 0.307 not under 0.199)"
+ }
+}

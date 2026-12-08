@@ -1,0 +1,111 @@
+{
+ "paper": {
+  "title": "DATS: Difficulty-Aware Task Sampler for Meta-Learning Physics-Informed Neural Networks",
+  "version": "ICLR 2024 proceedings PDF (OpenReview EvyYFSxdgB)",
+  "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/56dcc5a7b91a63f81bbcf91ba8699c74-Paper-Conference.pdf",
+  "pdf_sha256": "00371f809edbc3467ed683f918fd8ec7762e11b160f1d283164dd968c14c9fb7"
+ },
+ "depth": "express",
+ "sections_read": [
+  "Abstract",
+  "1 Introduction",
+  "2 Related Works",
+  "3 Preliminaries",
+  "4 Methodology (4.1, 4.2, DATS-w, DATS-rp)",
+  "5 Experiments intro",
+  "5.1 Ablation (Table 1)",
+  "5.2 Residual point sampling (Figure 2)",
+  "5.3 Varying budgets (Table 2, Figure 3, Figure 4, Figure 5, computational cost)",
+  "6 Limitations and Future Work",
+  "Appendix A derivation",
+  "Appendix B implementation details (B.1 to B.4)",
+  "Appendix C Navier-Stokes",
+  "Appendix D.1 hyper-parameters (Table D.3)",
+  "Appendix D.2 full results (Tables D.4, D.5)",
+  "Appendix D.3 generalization (Table D.6)"
+ ],
+ "pages_total": 21,
+ "pages_read": 14,
+ "pages_skimmed": 7,
+ "pages_read_list": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  12,
+  13,
+  14,
+  15,
+  16
+ ],
+ "pages_skimmed_list": [
+  10,
+  11,
+  17,
+  18,
+  19,
+  20,
+  21
+ ],
+ "figures_total": 15,
+ "figures_inspected": [
+  "Figure 3 (page 8, rendered as image, convection HyperPINN panel)",
+  "Figure 5 (page 9, rendered as image, convection HyperPINN budget 200)",
+  "Table 1 (text)",
+  "Table 2 (text and image)",
+  "Table D.4 (text)",
+  "Table D.5 (text)",
+  "Table D.6 (text)",
+  "Table D.3 (text)"
+ ],
+ "code": {
+  "repo": "https://github.com/maryamTolou/DATS_ICLR2024",
+  "commit": "af2b641b416e5899f40cc42493c8df0b9f9f1c61",
+  "license": "none (no LICENSE file in repository root); private use only",
+  "files_read": [
+   {
+    "path": "Convection/main.py",
+    "lines": 34
+   },
+   {
+    "path": "Convection/Convection.py",
+    "lines": 120
+   },
+   {
+    "path": "Convection/model.py (task_sampler, lines 354-469 read; rest grepped)",
+    "lines": 116
+   },
+   {
+    "path": "Convection/config/1000.json and the sampler, budget and architecture fields of every Convection config",
+    "lines": 49
+   }
+  ]
+ },
+ "excluded": [
+  {
+   "path": "Burger/, Helmholtz2D/, NavierStokes/, ReactionDiffusion/, General PDE Configurations/",
+   "reason": "not on the reproduced code path (convection HyperPINN only)"
+  },
+  {
+   "path": "Convection/network.py, utils/*",
+   "reason": "not read yet; read before the first run"
+  },
+  {
+   "path": "pages 10-11, 17-21",
+   "reason": "references and later appendix figures (D.6 onward), skimmed; nothing claimed from them"
+  }
+ ],
+ "open_questions": [
+  "Number of seeds behind each mean and spread in Tables D.4 to D.6 is not stated.",
+  "Code weight w_i uses sqrt(L_tr,i * L_val,j) * cosine(g_tr,i, g_val,j) summed over j, not the gradient dot product of equation 8; and eta multiplies w_i where equation 9 divides by beta.",
+  "Repository configs mix 7x8 and 5x16 PINN architectures for convection; Appendix B.2 states 5 layers of 16 (PINN) and 32 (hypernet). Which produced Table D.4 is unclear; the uniform budget-100 config (1000.json) is 7x8.",
+  "Uniform at budget 100 reports L2 1.107 but disparity 0.064, which suggests every task fails about equally; check by per-task errors.",
+  "Table 2 writes the convection PDE as u_t + beta u u_x; the code uses u_t + beta u_x.",
+  "Training and test beta values: the code hard-codes training beta = 1, 3, 5, 7, 9 and test beta = 2, 4, 6 (Convection/model.py lines 58-60 and 110-112), matching Table 2's 5 training and 3 test configurations; the paper does not list the values."
+ ]
+}

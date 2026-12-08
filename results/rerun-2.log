@@ -1,0 +1,4 @@
+uniform seed=0 mean_l2=0.7510 disparity=0.8810 seconds=2571.17
+dats seed=0 mean_l2=0.6251 disparity=0.9158 seconds=1058.19
+uniform_refresh seed=0 mean_l2=0.1330 disparity=0.1768 seconds=763.24
+exit 0

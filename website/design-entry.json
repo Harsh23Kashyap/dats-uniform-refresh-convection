@@ -1,0 +1,9 @@
+{
+ "slug": "dats-uniform-refresh-convection",
+ "institution": "RIT",
+ "area": "physics-informed machine learning: task sampling for meta-learned PINNs",
+ "accent": "#0c2b59",
+ "type_pairing": "Baskerville headings at 400 / Seravek text / Menlo figures",
+ "archetype": "space-time plotting sheet split: question and the paper's result left, characteristic diagram right; one case explorer below",
+ "signature": "characteristic-line glyph whose slope is the task's beta, drawn beside every beta label"
+}

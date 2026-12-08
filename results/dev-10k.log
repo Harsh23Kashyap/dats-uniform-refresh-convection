@@ -1,0 +1,3 @@
+dats seed=900 mean_l2=0.5249 disparity=0.9307 seconds=156.64
+uniform seed=900 mean_l2=0.8633 disparity=0.5752 seconds=121.55
+total_seconds=279.1

@@ -1,0 +1,148 @@
+{
+ "pairs": [
+  {
+   "name": "light primary text",
+   "fg": "#1b1d22",
+   "bg": "#f6f5f0",
+   "kind": "text"
+  },
+  {
+   "name": "light secondary text",
+   "fg": "#4a4d55",
+   "bg": "#f6f5f0",
+   "kind": "text"
+  },
+  {
+   "name": "light muted text",
+   "fg": "#5d6069",
+   "bg": "#f6f5f0",
+   "kind": "text"
+  },
+  {
+   "name": "light text on raised",
+   "fg": "#1b1d22",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light muted on raised",
+   "fg": "#5d6069",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light accent ink",
+   "fg": "#0c2b59",
+   "bg": "#f6f5f0",
+   "kind": "text"
+  },
+  {
+   "name": "light accent ink on raised",
+   "fg": "#0c2b59",
+   "bg": "#ffffff",
+   "kind": "text"
+  },
+  {
+   "name": "light text on accent button",
+   "fg": "#ffffff",
+   "bg": "#0c2b59",
+   "kind": "text"
+  },
+  {
+   "name": "light chart fixed uniform",
+   "fg": "#8a8d95",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "light chart DATS",
+   "fg": "#4a4d55",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "light chart refresh",
+   "fg": "#0c2b59",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "light control border",
+   "fg": "#767983",
+   "bg": "#ffffff",
+   "kind": "ui"
+  },
+  {
+   "name": "dark primary text",
+   "fg": "#ecebe6",
+   "bg": "#16181d",
+   "kind": "text"
+  },
+  {
+   "name": "dark secondary text",
+   "fg": "#b9bac0",
+   "bg": "#16181d",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted text",
+   "fg": "#a0a2aa",
+   "bg": "#16181d",
+   "kind": "text"
+  },
+  {
+   "name": "dark text on raised",
+   "fg": "#ecebe6",
+   "bg": "#1f2228",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted on raised",
+   "fg": "#a0a2aa",
+   "bg": "#1f2228",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent ink",
+   "fg": "#a9c2ea",
+   "bg": "#16181d",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent ink on raised",
+   "fg": "#a9c2ea",
+   "bg": "#1f2228",
+   "kind": "text"
+  },
+  {
+   "name": "dark text on accent button",
+   "fg": "#0f1420",
+   "bg": "#a9c2ea",
+   "kind": "text"
+  },
+  {
+   "name": "dark chart fixed uniform",
+   "fg": "#7d808a",
+   "bg": "#1f2228",
+   "kind": "ui"
+  },
+  {
+   "name": "dark chart DATS",
+   "fg": "#c4c5cb",
+   "bg": "#1f2228",
+   "kind": "ui"
+  },
+  {
+   "name": "dark chart refresh",
+   "fg": "#a9c2ea",
+   "bg": "#1f2228",
+   "kind": "ui"
+  },
+  {
+   "name": "dark control border",
+   "fg": "#80838c",
+   "bg": "#1f2228",
+   "kind": "ui"
+  }
+ ]
+}

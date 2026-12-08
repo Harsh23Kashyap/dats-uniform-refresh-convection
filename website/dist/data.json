@@ -1,0 +1,428 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "On 4 seeds, uniform sampling with points redrawn every 200 iterations closed 1.71 of the gap between fixed uniform sampling and DATS (bootstrap 95% interval 1.29 to 2.89).",
+   "display_values": [
+    "4",
+    "200",
+    "1.71",
+    "1.29",
+    "2.89"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Mean relative L2 error over the 5 training betas: fixed uniform 0.849, DATS 0.451, uniform with refresh 0.169.",
+   "display_values": [
+    "5",
+    "0.849",
+    "0.451",
+    "0.169"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Uniform with refresh was below fixed uniform on 4 of 4 seeds and below DATS on 4 of 4 seeds.",
+   "display_values": [
+    "4"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "By the sealed protocol the result is inconclusive: the uniform to DATS error ratio was 1.88 against a required 2, and the 95% t half-width on the gap was 0.307 against a required 0.199.",
+   "display_values": [
+    "95",
+    "1.88",
+    "2",
+    "0.307",
+    "0.199"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "The paper reports 1.107 for uniform sampling and 0.057 for DATS in this cell, a ratio of about 19.",
+   "display_values": [
+    "1.107",
+    "0.057",
+    "19"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "Seed 4 is missing in all 3 arms: the evaluation stopped at 78.6 minutes, and the protocol's 90-minute rule limited the cohort to seeds 0 to 3.",
+   "display_values": [
+    "4",
+    "3",
+    "78.6",
+    "90",
+    "0"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "Distinct residual points per task over 10000 iterations: fixed uniform 100, DATS 234, uniform with refresh 5000.",
+   "display_values": [
+    "10000",
+    "100",
+    "234",
+    "5000"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "An independent validator recomputed every reported number from the raw files: 136 of 136 checks passed and 6 of 6 planted corruptions were rejected.",
+   "display_values": [
+    "136",
+    "6"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "A clean rerun of seed 0 in all 3 arms matched mean L2 on 3 of 3 cells with absolute difference 0.0; seeds 1 to 3 were not rerun.",
+   "display_values": [
+    "0",
+    "3",
+    "0.0",
+    "1"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "This was a separate reimplementation at 10000 iterations on CPU, not the authors' code at 15001 iterations, so the difference from the paper is a difference in setup.",
+   "display_values": [
+    "10000",
+    "15001"
+   ]
+  }
+ ],
+ "cells": [
+  {
+   "method": "uniform",
+   "seed": 0,
+   "iters": 10000,
+   "source": "results/eval/uniform-seed0.json",
+   "source_sha256": "9e2bdf39aa411b0f2f764816c1b9cd4d2a80e43fb2c0b8a1cf617766aeceb85c",
+   "train_l2": {
+    "1.0": 0.1370748586235617,
+    "3.0": 0.7407340601509338,
+    "5.0": 0.8880632788550902,
+    "7.0": 0.971062897817676,
+    "9.0": 1.018068747181876
+   },
+   "test_l2": {
+    "2.0": 0.4543539116544267,
+    "4.0": 0.8257440852113798,
+    "6.0": 0.9349560600799429
+   },
+   "mean_l2": 0.7510007685258275,
+   "distinct_points_drawn": [
+    100,
+    100,
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "method": "dats",
+   "seed": 0,
+   "iters": 10000,
+   "source": "results/eval/dats-seed0.json",
+   "source_sha256": "5543c3c9de7f2c8aa4ebd65ae7834b40a1027aef45b2c2d7b809a5dafeec709f",
+   "train_l2": {
+    "1.0": 0.08791343457929338,
+    "3.0": 0.2582225019109264,
+    "5.0": 0.835484791254184,
+    "7.0": 1.0037268924638636,
+    "9.0": 0.9403001543257837
+   },
+   "test_l2": {
+    "2.0": 0.4873774815323297,
+    "4.0": 0.6753709758797287,
+    "6.0": 0.9198211573151611
+   },
+   "mean_l2": 0.6251295549068102,
+   "distinct_points_drawn": [
+    227,
+    205,
+    282,
+    209,
+    206
+   ]
+  },
+  {
+   "method": "uniform_refresh",
+   "seed": 0,
+   "iters": 10000,
+   "source": "results/eval/uniform_refresh-seed0.json",
+   "source_sha256": "5b4d480de405158e7c4a845e5b3d958b7a5c8a6e8c9b89c36fffab6aee6bc96a",
+   "train_l2": {
+    "1.0": 0.05663132843199742,
+    "3.0": 0.09766537832121971,
+    "5.0": 0.10994592547486072,
+    "7.0": 0.1673935909847813,
+    "9.0": 0.2334086728816149
+   },
+   "test_l2": {
+    "2.0": 0.11618469895846503,
+    "4.0": 0.11230674267213696,
+    "6.0": 0.13788443468167924
+   },
+   "mean_l2": 0.13300897921889482,
+   "distinct_points_drawn": [
+    5000,
+    5000,
+    5000,
+    5000,
+    5000
+   ]
+  },
+  {
+   "method": "uniform",
+   "seed": 1,
+   "iters": 10000,
+   "source": "results/eval/uniform-seed1.json",
+   "source_sha256": "534866913d8872eec6c15a0af5a7772533651246e64dcac4b9232aa9450937fc",
+   "train_l2": {
+    "1.0": 0.2095737050484861,
+    "3.0": 0.5764887640410776,
+    "5.0": 0.9632885700315209,
+    "7.0": 1.166931628079326,
+    "9.0": 1.2963846935502819
+   },
+   "test_l2": {
+    "2.0": 0.3539568933120487,
+    "4.0": 0.7912883720045633,
+    "6.0": 1.0818389553588852
+   },
+   "mean_l2": 0.8425334721501384,
+   "distinct_points_drawn": [
+    100,
+    100,
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "method": "dats",
+   "seed": 1,
+   "iters": 10000,
+   "source": "results/eval/dats-seed1.json",
+   "source_sha256": "4d6ea8994e57cc1b88f358d289fd0c9d10326918834cb8b5bbc74ef077d923f2",
+   "train_l2": {
+    "1.0": 0.05703639215931657,
+    "3.0": 0.22079210760589937,
+    "5.0": 0.43948620337600586,
+    "7.0": 0.676252438755749,
+    "9.0": 0.8139316028031451
+   },
+   "test_l2": {
+    "2.0": 0.1497009937014947,
+    "4.0": 0.32423829001279014,
+    "6.0": 0.5632059956379806
+   },
+   "mean_l2": 0.4414997489400232,
+   "distinct_points_drawn": [
+    256,
+    147,
+    311,
+    151,
+    232
+   ]
+  },
+  {
+   "method": "uniform_refresh",
+   "seed": 1,
+   "iters": 10000,
+   "source": "results/eval/uniform_refresh-seed1.json",
+   "source_sha256": "1c443a8289efbb9f682caadedbd2c9e9bdfa10fa04028433f6ddafe177cf81fb",
+   "train_l2": {
+    "1.0": 0.06022731312312285,
+    "3.0": 0.06513263530949208,
+    "5.0": 0.10691606428229034,
+    "7.0": 0.14632206912712173,
+    "9.0": 0.17403461627643133
+   },
+   "test_l2": {
+    "2.0": 0.10831527843071588,
+    "4.0": 0.10371685682632988,
+    "6.0": 0.12434379537501661
+   },
+   "mean_l2": 0.11052653962369167,
+   "distinct_points_drawn": [
+    5000,
+    5000,
+    5000,
+    5000,
+    5000
+   ]
+  },
+  {
+   "method": "uniform",
+   "seed": 2,
+   "iters": 10000,
+   "source": "results/eval/uniform-seed2.json",
+   "source_sha256": "194c2bafe4ce3966b4f8c8da0ee733691a8852911ed52a1136d7217bbf9ec05f",
+   "train_l2": {
+    "1.0": 0.5329133997407242,
+    "3.0": 0.7588398668444795,
+    "5.0": 0.9124414621175342,
+    "7.0": 0.958280336448045,
+    "9.0": 0.9516291777913918
+   },
+   "test_l2": {
+    "2.0": 0.6528185036353407,
+    "4.0": 0.8571237478222392,
+    "6.0": 0.940432094270854
+   },
+   "mean_l2": 0.822820848588435,
+   "distinct_points_drawn": [
+    100,
+    100,
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "method": "dats",
+   "seed": 2,
+   "iters": 10000,
+   "source": "results/eval/dats-seed2.json",
+   "source_sha256": "d7b3e3249e3c5ec6e6b5e0fde345f22d6306224e40d202872e8e041bafa3375c",
+   "train_l2": {
+    "1.0": 0.06168884716111255,
+    "3.0": 0.1285351777213195,
+    "5.0": 0.30060177705049734,
+    "7.0": 0.4667237716558552,
+    "9.0": 0.650427848095354
+   },
+   "test_l2": {
+    "2.0": 0.11642207126531914,
+    "4.0": 0.19296872152203065,
+    "6.0": 0.36342254046539524
+   },
+   "mean_l2": 0.3215954843368277,
+   "distinct_points_drawn": [
+    237,
+    201,
+    249,
+    166,
+    224
+   ]
+  },
+  {
+   "method": "uniform_refresh",
+   "seed": 2,
+   "iters": 10000,
+   "source": "results/eval/uniform_refresh-seed2.json",
+   "source_sha256": "0275edc2a11f3e9126eedaf5d6043c5a7e602bf8c117c3205a77316f33663ee0",
+   "train_l2": {
+    "1.0": 0.04075956279349108,
+    "3.0": 0.07063971405147865,
+    "5.0": 0.13336375244280535,
+    "7.0": 0.20666417005559864,
+    "9.0": 0.2521563916056515
+   },
+   "test_l2": {
+    "2.0": 0.05150294236937381,
+    "4.0": 0.09754328515335031,
+    "6.0": 0.1718407612612097
+   },
+   "mean_l2": 0.14071671818980505,
+   "distinct_points_drawn": [
+    5000,
+    5000,
+    5000,
+    5000,
+    5000
+   ]
+  },
+  {
+   "method": "uniform",
+   "seed": 3,
+   "iters": 10000,
+   "source": "results/eval/uniform-seed3.json",
+   "source_sha256": "cab75ff1741660cfa7691644f52776aeadf0245ceb9ec3cdf4428b6dbe379d26",
+   "train_l2": {
+    "1.0": 1.0898955569027655,
+    "3.0": 0.9870828609619653,
+    "5.0": 0.9423144049240959,
+    "7.0": 0.9387120139231159,
+    "9.0": 0.940978387900172
+   },
+   "test_l2": {
+    "2.0": 1.0132901509576873,
+    "4.0": 0.9628305000102247,
+    "6.0": 0.9377327052350821
+   },
+   "mean_l2": 0.9797966449224228,
+   "distinct_points_drawn": [
+    100,
+    100,
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "method": "dats",
+   "seed": 3,
+   "iters": 10000,
+   "source": "results/eval/dats-seed3.json",
+   "source_sha256": "3f11788428a219f381f89f6ddfc83755b3e1a866b974f8a65c312e7f4f72078f",
+   "train_l2": {
+    "1.0": 0.09486706210169646,
+    "3.0": 0.18126895959478756,
+    "5.0": 0.3064757577560973,
+    "7.0": 0.6209958969037227,
+    "9.0": 0.8795616236514293
+   },
+   "test_l2": {
+    "2.0": 0.17039560450446875,
+    "4.0": 0.23630146023279588,
+    "6.0": 0.4438440719293849
+   },
+   "mean_l2": 0.41663386000154673,
+   "distinct_points_drawn": [
+    275,
+    241,
+    232,
+    205,
+    427
+   ]
+  },
+  {
+   "method": "uniform_refresh",
+   "seed": 3,
+   "iters": 10000,
+   "source": "results/eval/uniform_refresh-seed3.json",
+   "source_sha256": "f398c32cfba6b0def6b453a3fbd4a9d8d5ab89ccf5a7135c095dcccb5e6d3f1e",
+   "train_l2": {
+    "1.0": 0.07823255759658905,
+    "3.0": 0.1697870268589713,
+    "5.0": 0.2781700224129437,
+    "7.0": 0.4226105681512342,
+    "9.0": 0.5044098199739544
+   },
+   "test_l2": {
+    "2.0": 0.11079332921554635,
+    "4.0": 0.22825385606919116,
+    "6.0": 0.3472755921030999
+   },
+   "mean_l2": 0.2906419989987385,
+   "distinct_points_drawn": [
+    5000,
+    5000,
+    5000,
+    5000,
+    5000
+   ]
+  }
+ ],
+ "data_sha256": "d7b8c99c02d4278e7c21608c390062a08e5a19d868204c0de3edbbed2ac2635f"
+}

@@ -1,0 +1,16 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["dats-convection-prefs"],
+  "steps": [
+    {"name": "choose seed 2", "actions": [{"click": "[data-seed='2']"}], "expect": [{"text": ["#case-title", "Seed 2"]}, {"count": ["#case-table tbody tr", 8]}]},
+    {"name": "compare DATS against refresh", "actions": [{"select": ["#arm-a", "dats"]}], "expect": [{"text": ["#case-title", "Seed 2: DATS against Uniform with refresh"]}, {"text": ["#case-table thead", "DATS"]}]},
+    {"name": "open limits", "actions": [{"click": "details:nth-of-type(3) summary"}], "expect": [{"visible": "details[open] p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}, {"text": ["#playstate", "static"]}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "colorSchemes": ["dark"],
+  "export": {"before": [{"click": "[data-seed='1']"}], "trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 8
+}

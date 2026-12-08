@@ -1,0 +1,64 @@
+{
+ "label": "clean rerun",
+ "environment": "same locked environment (environment/uv.lock, environment/.venv), no new build; PYTHONDONTWRITEBYTECODE=1, python -B, PIP_NO_CACHE_DIR=1, fresh empty XDG_CACHE_HOME",
+ "commands": [
+  "cd ../../toolkit && PYTHONDONTWRITEBYTECODE=1 PIP_NO_CACHE_DIR=1 XDG_CACHE_HOME=$(mktemp -d) python3 -m prt heavy -- ./environment/.venv/bin/python -B ./rerun/rerun_cells.py --seeds 0 --out results/rerun-2"
+ ],
+ "rerun_dir": "results/rerun-2",
+ "seeds_rerun": [
+  0
+ ],
+ "cohort_seeds": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "compared": [
+  "results/eval/<arm>-seed<s>.json#/mean_l2 vs results/rerun-2/<arm>-seed<s>.json#/mean_l2",
+  "#/method",
+  "#/seed",
+  "#/iters"
+ ],
+ "excluded_fields": [
+  "seconds",
+  "sampler_history"
+ ],
+ "tolerances": {
+  "mean_l2_abs": 0.01,
+  "C_abs": 0.1,
+  "verdict": "same category"
+ },
+ "cells": [
+  {
+   "cell": "uniform-seed0.json",
+   "first_mean_l2": 0.7510007685258275,
+   "rerun_mean_l2": 0.7510007685258275,
+   "abs_diff": 0.0,
+   "identity_match": true,
+   "within_tolerance": true
+  },
+  {
+   "cell": "dats-seed0.json",
+   "first_mean_l2": 0.6251295549068102,
+   "rerun_mean_l2": 0.6251295549068102,
+   "abs_diff": 0.0,
+   "identity_match": true,
+   "within_tolerance": true
+  },
+  {
+   "cell": "uniform_refresh-seed0.json",
+   "first_mean_l2": 0.13300897921889482,
+   "rerun_mean_l2": 0.13300897921889482,
+   "abs_diff": 0.0,
+   "identity_match": true,
+   "within_tolerance": true
+  }
+ ],
+ "cells_compared": 3,
+ "cells_missing": [],
+ "cohort_C_compared": false,
+ "cohort_C_note": "C rule not checked: only seeds [0] of cohort [0, 1, 2, 3] were rerun",
+ "matched": true,
+ "differences": []
+}

@@ -1,0 +1,797 @@
+{
+ "validator": "validate/validate_eval.py",
+ "label": "separately implemented local validation",
+ "inputs": {
+  "results/eval/dats-seed0.json": "5543c3c9de7f2c8aa4ebd65ae7834b40a1027aef45b2c2d7b809a5dafeec709f",
+  "results/eval/dats-seed1.json": "4d6ea8994e57cc1b88f358d289fd0c9d10326918834cb8b5bbc74ef077d923f2",
+  "results/eval/dats-seed2.json": "d7b3e3249e3c5ec6e6b5e0fde345f22d6306224e40d202872e8e041bafa3375c",
+  "results/eval/dats-seed3.json": "3f11788428a219f381f89f6ddfc83755b3e1a866b974f8a65c312e7f4f72078f",
+  "results/eval/progress.jsonl": "c7ebf6cd14438ca0daa004639934b4ef18a9a2f59eb483ff94fa344bd8ca9951",
+  "results/eval/uniform-seed0.json": "9e2bdf39aa411b0f2f764816c1b9cd4d2a80e43fb2c0b8a1cf617766aeceb85c",
+  "results/eval/uniform-seed1.json": "534866913d8872eec6c15a0af5a7772533651246e64dcac4b9232aa9450937fc",
+  "results/eval/uniform-seed2.json": "194c2bafe4ce3966b4f8c8da0ee733691a8852911ed52a1136d7217bbf9ec05f",
+  "results/eval/uniform-seed3.json": "cab75ff1741660cfa7691644f52776aeadf0245ceb9ec3cdf4428b6dbe379d26",
+  "results/eval/uniform-seed4.json": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "results/eval/uniform_refresh-seed0.json": "5b4d480de405158e7c4a845e5b3d958b7a5c8a6e8c9b89c36fffab6aee6bc96a",
+  "results/eval/uniform_refresh-seed1.json": "1c443a8289efbb9f682caadedbd2c9e9bdfa10fa04028433f6ddafe177cf81fb",
+  "results/eval/uniform_refresh-seed2.json": "0275edc2a11f3e9126eedaf5d6043c5a7e602bf8c117c3205a77316f33663ee0",
+  "results/eval/uniform_refresh-seed3.json": "f398c32cfba6b0def6b453a3fbd4a9d8d5ab89ccf5a7135c095dcccb5e6d3f1e",
+  "results/eval-summary.json": "5cee98b8441c5be1f23a932a7d47e725f7659a8cc888cf89dc4070247df0dd40",
+  "PROTOCOL.md": "741d33d9bffbea12dce5ed15915d00f478979a1d451bae9b4608c11bdf5c50d4"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "dats-seed0.json: filename matches method and seed",
+   "ok": true,
+   "detail": "dats 0"
+  },
+  {
+   "name": "dats-seed0.json: cohort seed, not development",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "dats-seed0.json: iterations and budget",
+   "ok": true,
+   "detail": "10000 100"
+  },
+  {
+   "name": "dats-seed0.json: train and test beta splits",
+   "ok": true,
+   "detail": "1.0,3.0,5.0,7.0,9.0 | 2.0,4.0,6.0"
+  },
+  {
+   "name": "dats-seed0.json: L2 values finite and non-negative",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dats-seed0.json: mean_l2 recomputed",
+   "ok": true,
+   "detail": "0.6251295549068102 vs 0.6251295549068102"
+  },
+  {
+   "name": "dats-seed0.json: disparity recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dats-seed0.json: mean_test_l2 recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dats-seed0.json: point counts consistent with arm",
+   "ok": true,
+   "detail": "distinct [227, 205, 282, 209, 206] final [101, 100, 99, 98, 100]"
+  },
+  {
+   "name": "dats-seed1.json: filename matches method and seed",
+   "ok": true,
+   "detail": "dats 1"
+  },
+  {
+   "name": "dats-seed1.json: cohort seed, not development",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "dats-seed1.json: iterations and budget",
+   "ok": true,
+   "detail": "10000 100"
+  },
+  {
+   "name": "dats-seed1.json: train and test beta splits",
+   "ok": true,
+   "detail": "1.0,3.0,5.0,7.0,9.0 | 2.0,4.0,6.0"
+  },
+  {
+   "name": "dats-seed1.json: L2 values finite and non-negative",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dats-seed1.json: mean_l2 recomputed",
+   "ok": true,
+   "detail": "0.4414997489400232 vs 0.4414997489400232"
+  },
+  {
+   "name": "dats-seed1.json: disparity recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dats-seed1.json: mean_test_l2 recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dats-seed1.json: point counts consistent with arm",
+   "ok": true,
+   "detail": "distinct [256, 147, 311, 151, 232] final [101, 100, 99, 99, 98]"
+  },
+  {
+   "name": "dats-seed2.json: filename matches method and seed",
+   "ok": true,
+   "detail": "dats 2"
+  },
+  {
+   "name": "dats-seed2.json: cohort seed, not development",
+   "ok": true,
+   "detail": "2"
+  },
+  {
+   "name": "dats-seed2.json: iterations and budget",
+   "ok": true,
+   "detail": "10000 100"
+  },
+  {
+   "name": "dats-seed2.json: train and test beta splits",
+   "ok": true,
+   "detail": "1.0,3.0,5.0,7.0,9.0 | 2.0,4.0,6.0"
+  },
+  {
+   "name": "dats-seed2.json: L2 values finite and non-negative",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dats-seed2.json: mean_l2 recomputed",
+   "ok": true,
+   "detail": "0.3215954843368277 vs 0.3215954843368277"
+  },
+  {
+   "name": "dats-seed2.json: disparity recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dats-seed2.json: mean_test_l2 recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dats-seed2.json: point counts consistent with arm",
+   "ok": true,
+   "detail": "distinct [237, 201, 249, 166, 224] final [97, 98, 101, 101, 100]"
+  },
+  {
+   "name": "dats-seed3.json: filename matches method and seed",
+   "ok": true,
+   "detail": "dats 3"
+  },
+  {
+   "name": "dats-seed3.json: cohort seed, not development",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "name": "dats-seed3.json: iterations and budget",
+   "ok": true,
+   "detail": "10000 100"
+  },
+  {
+   "name": "dats-seed3.json: train and test beta splits",
+   "ok": true,
+   "detail": "1.0,3.0,5.0,7.0,9.0 | 2.0,4.0,6.0"
+  },
+  {
+   "name": "dats-seed3.json: L2 values finite and non-negative",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dats-seed3.json: mean_l2 recomputed",
+   "ok": true,
+   "detail": "0.41663386000154673 vs 0.41663386000154673"
+  },
+  {
+   "name": "dats-seed3.json: disparity recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dats-seed3.json: mean_test_l2 recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dats-seed3.json: point counts consistent with arm",
+   "ok": true,
+   "detail": "distinct [275, 241, 232, 205, 427] final [98, 98, 99, 103, 99]"
+  },
+  {
+   "name": "uniform-seed0.json: filename matches method and seed",
+   "ok": true,
+   "detail": "uniform 0"
+  },
+  {
+   "name": "uniform-seed0.json: cohort seed, not development",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "uniform-seed0.json: iterations and budget",
+   "ok": true,
+   "detail": "10000 100"
+  },
+  {
+   "name": "uniform-seed0.json: train and test beta splits",
+   "ok": true,
+   "detail": "1.0,3.0,5.0,7.0,9.0 | 2.0,4.0,6.0"
+  },
+  {
+   "name": "uniform-seed0.json: L2 values finite and non-negative",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "uniform-seed0.json: mean_l2 recomputed",
+   "ok": true,
+   "detail": "0.7510007685258275 vs 0.7510007685258275"
+  },
+  {
+   "name": "uniform-seed0.json: disparity recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "uniform-seed0.json: mean_test_l2 recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "uniform-seed0.json: point counts consistent with arm",
+   "ok": true,
+   "detail": "distinct [100, 100, 100, 100, 100] final [100, 100, 100, 100, 100]"
+  },
+  {
+   "name": "uniform-seed1.json: filename matches method and seed",
+   "ok": true,
+   "detail": "uniform 1"
+  },
+  {
+   "name": "uniform-seed1.json: cohort seed, not development",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "uniform-seed1.json: iterations and budget",
+   "ok": true,
+   "detail": "10000 100"
+  },
+  {
+   "name": "uniform-seed1.json: train and test beta splits",
+   "ok": true,
+   "detail": "1.0,3.0,5.0,7.0,9.0 | 2.0,4.0,6.0"
+  },
+  {
+   "name": "uniform-seed1.json: L2 values finite and non-negative",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "uniform-seed1.json: mean_l2 recomputed",
+   "ok": true,
+   "detail": "0.8425334721501384 vs 0.8425334721501384"
+  },
+  {
+   "name": "uniform-seed1.json: disparity recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "uniform-seed1.json: mean_test_l2 recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "uniform-seed1.json: point counts consistent with arm",
+   "ok": true,
+   "detail": "distinct [100, 100, 100, 100, 100] final [100, 100, 100, 100, 100]"
+  },
+  {
+   "name": "uniform-seed2.json: filename matches method and seed",
+   "ok": true,
+   "detail": "uniform 2"
+  },
+  {
+   "name": "uniform-seed2.json: cohort seed, not development",
+   "ok": true,
+   "detail": "2"
+  },
+  {
+   "name": "uniform-seed2.json: iterations and budget",
+   "ok": true,
+   "detail": "10000 100"
+  },
+  {
+   "name": "uniform-seed2.json: train and test beta splits",
+   "ok": true,
+   "detail": "1.0,3.0,5.0,7.0,9.0 | 2.0,4.0,6.0"
+  },
+  {
+   "name": "uniform-seed2.json: L2 values finite and non-negative",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "uniform-seed2.json: mean_l2 recomputed",
+   "ok": true,
+   "detail": "0.822820848588435 vs 0.822820848588435"
+  },
+  {
+   "name": "uniform-seed2.json: disparity recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "uniform-seed2.json: mean_test_l2 recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "uniform-seed2.json: point counts consistent with arm",
+   "ok": true,
+   "detail": "distinct [100, 100, 100, 100, 100] final [100, 100, 100, 100, 100]"
+  },
+  {
+   "name": "uniform-seed3.json: filename matches method and seed",
+   "ok": true,
+   "detail": "uniform 3"
+  },
+  {
+   "name": "uniform-seed3.json: cohort seed, not development",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "name": "uniform-seed3.json: iterations and budget",
+   "ok": true,
+   "detail": "10000 100"
+  },
+  {
+   "name": "uniform-seed3.json: train and test beta splits",
+   "ok": true,
+   "detail": "1.0,3.0,5.0,7.0,9.0 | 2.0,4.0,6.0"
+  },
+  {
+   "name": "uniform-seed3.json: L2 values finite and non-negative",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "uniform-seed3.json: mean_l2 recomputed",
+   "ok": true,
+   "detail": "0.9797966449224228 vs 0.9797966449224228"
+  },
+  {
+   "name": "uniform-seed3.json: disparity recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "uniform-seed3.json: mean_test_l2 recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "uniform-seed3.json: point counts consistent with arm",
+   "ok": true,
+   "detail": "distinct [100, 100, 100, 100, 100] final [100, 100, 100, 100, 100]"
+  },
+  {
+   "name": "uniform_refresh-seed0.json: filename matches method and seed",
+   "ok": true,
+   "detail": "uniform_refresh 0"
+  },
+  {
+   "name": "uniform_refresh-seed0.json: cohort seed, not development",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "uniform_refresh-seed0.json: iterations and budget",
+   "ok": true,
+   "detail": "10000 100"
+  },
+  {
+   "name": "uniform_refresh-seed0.json: train and test beta splits",
+   "ok": true,
+   "detail": "1.0,3.0,5.0,7.0,9.0 | 2.0,4.0,6.0"
+  },
+  {
+   "name": "uniform_refresh-seed0.json: L2 values finite and non-negative",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "uniform_refresh-seed0.json: mean_l2 recomputed",
+   "ok": true,
+   "detail": "0.13300897921889482 vs 0.13300897921889482"
+  },
+  {
+   "name": "uniform_refresh-seed0.json: disparity recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "uniform_refresh-seed0.json: mean_test_l2 recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "uniform_refresh-seed0.json: point counts consistent with arm",
+   "ok": true,
+   "detail": "distinct [5000, 5000, 5000, 5000, 5000] final [100, 100, 100, 100, 100]"
+  },
+  {
+   "name": "uniform_refresh-seed1.json: filename matches method and seed",
+   "ok": true,
+   "detail": "uniform_refresh 1"
+  },
+  {
+   "name": "uniform_refresh-seed1.json: cohort seed, not development",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "name": "uniform_refresh-seed1.json: iterations and budget",
+   "ok": true,
+   "detail": "10000 100"
+  },
+  {
+   "name": "uniform_refresh-seed1.json: train and test beta splits",
+   "ok": true,
+   "detail": "1.0,3.0,5.0,7.0,9.0 | 2.0,4.0,6.0"
+  },
+  {
+   "name": "uniform_refresh-seed1.json: L2 values finite and non-negative",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "uniform_refresh-seed1.json: mean_l2 recomputed",
+   "ok": true,
+   "detail": "0.11052653962369167 vs 0.11052653962369167"
+  },
+  {
+   "name": "uniform_refresh-seed1.json: disparity recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "uniform_refresh-seed1.json: mean_test_l2 recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "uniform_refresh-seed1.json: point counts consistent with arm",
+   "ok": true,
+   "detail": "distinct [5000, 5000, 5000, 5000, 5000] final [100, 100, 100, 100, 100]"
+  },
+  {
+   "name": "uniform_refresh-seed2.json: filename matches method and seed",
+   "ok": true,
+   "detail": "uniform_refresh 2"
+  },
+  {
+   "name": "uniform_refresh-seed2.json: cohort seed, not development",
+   "ok": true,
+   "detail": "2"
+  },
+  {
+   "name": "uniform_refresh-seed2.json: iterations and budget",
+   "ok": true,
+   "detail": "10000 100"
+  },
+  {
+   "name": "uniform_refresh-seed2.json: train and test beta splits",
+   "ok": true,
+   "detail": "1.0,3.0,5.0,7.0,9.0 | 2.0,4.0,6.0"
+  },
+  {
+   "name": "uniform_refresh-seed2.json: L2 values finite and non-negative",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "uniform_refresh-seed2.json: mean_l2 recomputed",
+   "ok": true,
+   "detail": "0.14071671818980505 vs 0.14071671818980505"
+  },
+  {
+   "name": "uniform_refresh-seed2.json: disparity recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "uniform_refresh-seed2.json: mean_test_l2 recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "uniform_refresh-seed2.json: point counts consistent with arm",
+   "ok": true,
+   "detail": "distinct [5000, 5000, 5000, 5000, 5000] final [100, 100, 100, 100, 100]"
+  },
+  {
+   "name": "uniform_refresh-seed3.json: filename matches method and seed",
+   "ok": true,
+   "detail": "uniform_refresh 3"
+  },
+  {
+   "name": "uniform_refresh-seed3.json: cohort seed, not development",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "name": "uniform_refresh-seed3.json: iterations and budget",
+   "ok": true,
+   "detail": "10000 100"
+  },
+  {
+   "name": "uniform_refresh-seed3.json: train and test beta splits",
+   "ok": true,
+   "detail": "1.0,3.0,5.0,7.0,9.0 | 2.0,4.0,6.0"
+  },
+  {
+   "name": "uniform_refresh-seed3.json: L2 values finite and non-negative",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "uniform_refresh-seed3.json: mean_l2 recomputed",
+   "ok": true,
+   "detail": "0.2906419989987385 vs 0.2906419989987385"
+  },
+  {
+   "name": "uniform_refresh-seed3.json: disparity recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "uniform_refresh-seed3.json: mean_test_l2 recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "uniform_refresh-seed3.json: point counts consistent with arm",
+   "ok": true,
+   "detail": "distinct [5000, 5000, 5000, 5000, 5000] final [100, 100, 100, 100, 100]"
+  },
+  {
+   "name": "seeds complete match report",
+   "ok": true,
+   "detail": "[0, 1, 2, 3]"
+  },
+  {
+   "name": "per-seed mean L2 uniform match report",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mean L2 uniform match report",
+   "ok": true,
+   "detail": "0.8490"
+  },
+  {
+   "name": "distinct points uniform match report",
+   "ok": true,
+   "detail": "100.0"
+  },
+  {
+   "name": "test L2 uniform match report",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "disparity uniform match report",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "per-seed mean L2 dats match report",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mean L2 dats match report",
+   "ok": true,
+   "detail": "0.4512"
+  },
+  {
+   "name": "distinct points dats match report",
+   "ok": true,
+   "detail": "234.15"
+  },
+  {
+   "name": "test L2 dats match report",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "disparity dats match report",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "per-seed mean L2 uniform_refresh match report",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mean L2 uniform_refresh match report",
+   "ok": true,
+   "detail": "0.1687"
+  },
+  {
+   "name": "distinct points uniform_refresh match report",
+   "ok": true,
+   "detail": "5000.0"
+  },
+  {
+   "name": "test L2 uniform_refresh match report",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "disparity uniform_refresh match report",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C match report",
+   "ok": true,
+   "detail": "1.7101"
+  },
+  {
+   "name": "C bootstrap interval match report",
+   "ok": true,
+   "detail": "[1.2883, 2.8857]"
+  },
+  {
+   "name": "fidelity count and ratio match report",
+   "ok": true,
+   "detail": "4 of 4, ratio 1.882, passes False"
+  },
+  {
+   "name": "precision floor match report",
+   "ok": true,
+   "detail": "half-width 0.307 vs half gap 0.199"
+  },
+  {
+   "name": "direction counts match report",
+   "ok": true,
+   "detail": "R<U 4, R>D 0"
+  },
+  {
+   "name": "tie margin match report",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "verdict match report",
+   "ok": true,
+   "detail": "inconclusive"
+  },
+  {
+   "name": "membership: 12 cells on seeds 0 to 3, seed 4 missing",
+   "ok": true,
+   "detail": "present 12, missing ['dats-seed4.json', 'uniform-seed4.json', 'uniform_refresh-seed4.json'], empty files ['uniform-seed4.json']"
+  },
+  {
+   "name": "missing runs match report",
+   "ok": true,
+   "detail": "['uniform-seed4', 'dats-seed4', 'uniform_refresh-seed4']"
+  },
+  {
+   "name": "partial cohort labelled",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "progress log ends inside uniform seed 4",
+   "ok": true,
+   "detail": "uniform seed 4 iter 3250, 506 lines"
+  },
+  {
+   "name": "PROTOCOL.md hash equals the sealed hash",
+   "ok": true,
+   "detail": "741d33d9bffbea12"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap two uniform seed files",
+   "rejected": true
+  },
+  {
+   "name": "score change: dats seed 2 beta 5 L2 plus 0.05",
+   "rejected": true
+  },
+  {
+   "name": "membership change: drop uniform_refresh seed 3",
+   "rejected": true
+  },
+  {
+   "name": "label flip: dats seed 1 relabelled uniform_refresh",
+   "rejected": true
+  },
+  {
+   "name": "development seed planted in cohort",
+   "rejected": true
+  },
+  {
+   "name": "split leak: swap a train and a test beta",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 1.7100919510643373,
+  "seeds": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "per_seed": {
+   "uniform": [
+    0.7510007685258275,
+    0.8425334721501384,
+    0.822820848588435,
+    0.9797966449224228
+   ],
+   "dats": [
+    0.6251295549068102,
+    0.4414997489400232,
+    0.3215954843368277,
+    0.41663386000154673
+   ],
+   "uniform_refresh": [
+    0.13300897921889482,
+    0.11052653962369167,
+    0.14071671818980505,
+    0.2906419989987385
+   ]
+  },
+  "mean_l2": {
+   "uniform": 0.8490379335467059,
+   "dats": 0.45121466204630195,
+   "uniform_refresh": 0.16872355900778252
+  },
+  "C": 1.7100919510643373,
+  "C_bootstrap_95": [
+   1.288307068608768,
+   2.8857156812309084
+  ],
+  "bootstrap_nan": 0,
+  "dats_lower_seeds": 4,
+  "ratio_U_over_D": 1.8816718625592463,
+  "fidelity_passes": false,
+  "mean_gap": 0.397823271500404,
+  "t_half_width": 0.3074068046313433,
+  "floor_passes": false,
+  "R_below_U": 4,
+  "R_above_D": 0,
+  "mean_abs_R_minus_D": 0.28249110303851943,
+  "tie_limit": 0.099455817875101,
+  "distinct": {
+   "uniform": 100.0,
+   "dats": 234.15,
+   "uniform_refresh": 5000.0
+  },
+  "test_l2": {
+   "uniform": 0.8171971649627228,
+   "dats": 0.38692244699990663,
+   "uniform_refresh": 0.14249679775967625
+  },
+  "disparity": {
+   "uniform": 0.6360888391867702,
+   "dats": 0.7615355577530933,
+   "uniform_refresh": 0.23203968469811292
+  },
+  "verdict": "inconclusive"
+ }
+}

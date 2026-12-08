@@ -1,0 +1,78 @@
+{
+ "seeds_complete": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "missing_runs": [
+  "uniform-seed4",
+  "dats-seed4",
+  "uniform_refresh-seed4"
+ ],
+ "partial_cohort": true,
+ "per_seed_mean_l2": {
+  "uniform": {
+   "0": 0.7510007685258275,
+   "1": 0.8425334721501384,
+   "2": 0.822820848588435,
+   "3": 0.9797966449224228
+  },
+  "dats": {
+   "0": 0.6251295549068102,
+   "1": 0.4414997489400232,
+   "2": 0.3215954843368277,
+   "3": 0.41663386000154673
+  },
+  "uniform_refresh": {
+   "0": 0.13300897921889482,
+   "1": 0.11052653962369167,
+   "2": 0.14071671818980505,
+   "3": 0.2906419989987385
+  }
+ },
+ "mean_l2": {
+  "uniform": 0.8490379335467059,
+  "dats": 0.45121466204630195,
+  "uniform_refresh": 0.16872355900778252
+ },
+ "C": 1.7100919510643373,
+ "C_bootstrap_95": [
+  1.288307068608768,
+  2.8857156812309084
+ ],
+ "bootstrap_nan_resamples": 0,
+ "fidelity": {
+  "dats_lower_seeds": 4,
+  "of": 4,
+  "ratio_U_over_D": 1.8816718625592463,
+  "passes": false
+ },
+ "precision_floor": {
+  "mean_gap": 0.397823271500404,
+  "t_half_width": 0.3074068046313433,
+  "passes": false
+ },
+ "R_below_U_seeds": 4,
+ "R_above_D_seeds": 0,
+ "tie_margin": {
+  "mean_abs_R_minus_D": 0.28249110303851943,
+  "limit": 0.099455817875101
+ },
+ "mean_distinct_points_per_task": {
+  "uniform": 100.0,
+  "dats": 234.15,
+  "uniform_refresh": 5000.0
+ },
+ "mean_test_l2": {
+  "uniform": 0.8171971649627228,
+  "dats": 0.38692244699990663,
+  "uniform_refresh": 0.14249679775967625
+ },
+ "mean_disparity": {
+  "uniform": 0.6360888391867702,
+  "dats": 0.7615355577530933,
+  "uniform_refresh": 0.23203968469811292
+ },
+ "verdict": "inconclusive"
+}
