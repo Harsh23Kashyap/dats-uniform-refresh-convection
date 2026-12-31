@@ -1,5 +1,7 @@
 # Uniform task sampling with point refresh on the DATS convection HyperPINN
 
+[Open the interactive study](https://harsh23kashyap.github.io/dats-uniform-refresh-convection/)
+
 A small local study of one cell of DATS (Toloubidokhti et al., "DATS: Difficulty-Aware Task Sampler for Meta-Learning Physics-Informed Neural Networks", ICLR 2024): the convection HyperPINN with 100 residual points per task, where the paper's Table D.4 reports a mean relative L2 error of 1.107 for uniform task sampling and 0.057 for DATS.
 
 ## Question

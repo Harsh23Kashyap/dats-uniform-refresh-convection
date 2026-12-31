@@ -37,7 +37,8 @@ function hero(data: StudyData): string {
   return `
   <section class="hero" aria-labelledby="question">
     <div class="hero-text">
-      <h1 id="question">Which tasks should a meta-learned PINN train on, and where should its residual points go?</h1>
+      <h1 id="question">Can refreshing training points help a model learn convection tasks?</h1>
+      <p><strong>Refreshing points cut mean error on all four completed seeds. Two other checks failed, so the study’s result is inconclusive.</strong></p>
       <p class="lede">DATS treats each value of a PDE parameter as a task. It sets each task's sampling probability in closed form from how that task's training gradient lines up with the validation gradients, and its DATS-rp variant uses those probabilities to split a fixed residual-point budget across tasks.</p>
       <div class="paper-card">
         <h2>What the paper reported: convection, 100 residual points per task</h2>
