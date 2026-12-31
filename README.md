@@ -67,7 +67,7 @@ Our code is MIT (LICENSE). Paper, upstream code and dependency licenses are in D
 
 ## Assistance and affiliation
 
-Written with AI assistance and checked by the author. This is an independent study, not affiliated with or endorsed by the paper's authors or their institutions.
+This is an independent study, not affiliated with or endorsed by the paper's authors or their institutions.
 
 ## Running the scripts from this repository
 
