@@ -94,7 +94,7 @@ function explorer(): string {
     </div>
     <h3 id="case-title" aria-live="polite"></h3>
     <figure class="chart-figure">
-      <svg id="chart" viewBox="0 0 640 300" role="img" aria-labelledby="chart-title"><title id="chart-title">Relative L2 error by beta</title></svg>
+      <svg id="chart" viewBox="0 0 640 340" role="img" aria-labelledby="chart-title"><title id="chart-title">Relative L2 error by beta</title></svg>
       <figcaption>
         <ul class="legend">
           <li><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><circle cx="6" cy="6" r="4" class="m-uniform"/></svg> Fixed uniform</li>
@@ -186,7 +186,7 @@ function drawDiagram(svg: SVGSVGElement): (step: number, steps: number) => void 
 }
 
 function drawChart(svg: SVGSVGElement, cells: Cell[]): void {
-  const W = 640, H = 300, L = 52, R = 16, T = 16, B = 52;
+  const W = 640, H = 340, L = 92, R = 22, T = 32, B = 74;
   const pw = W - L - R, ph = H - T - B;
   const betas = [1, 2, 3, 4, 5, 6, 7, 8, 9];
   const all = cells.flatMap((c) => [...Object.values(c.train_l2), ...Object.values(c.test_l2)]);
@@ -201,10 +201,10 @@ function drawChart(svg: SVGSVGElement, cells: Cell[]): void {
     p.push(`<text class="axis num" x="${L - 8}" y="${yOf(v) + 4}" text-anchor="end">${v.toFixed(2)}</text>`);
   }
   betas.forEach((b) => {
-    p.push(`<text class="axis num" x="${xOf(b)}" y="${T + ph + 18}" text-anchor="middle">${b}</text>`);
-    p.push(`<line class="glyph-line" x1="${xOf(b) - 5}" y1="${T + ph + 38}" x2="${xOf(b) - 5 + (b / 9) * 10}" y2="${T + ph + 26}"/>`);
+    p.push(`<text class="axis num" x="${xOf(b)}" y="${T + ph + 24}" text-anchor="middle">${b}</text>`);
+    p.push(`<line class="glyph-line" x1="${xOf(b) - 5}" y1="${T + ph + 45}" x2="${xOf(b) - 5 + (b / 9) * 10}" y2="${T + ph + 33}"/>`);
   });
-  p.push(`<text class="axis" x="${L + pw}" y="${H - 2}" text-anchor="end">beta</text>`);
+  p.push(`<text class="axis" x="${L + pw}" y="${H - 10}" text-anchor="end">beta</text>`);
   const offsets: Record<Method, number> = { uniform: -9, dats: 0, uniform_refresh: 9 };
   for (const c of cells) {
     const vals = { ...c.train_l2, ...c.test_l2 };

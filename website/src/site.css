@@ -142,3 +142,7 @@ details p { color: var(--text-2); }
 
 .legend svg { width: 12px; height: 12px; flex: none; display: inline-block; }
 h1, h2, h3, .wordmark { hyphens: auto; overflow-wrap: break-word; }
+
+@media (max-width: 40rem) {
+  #chart .axis { font-size: 28px; }
+}
