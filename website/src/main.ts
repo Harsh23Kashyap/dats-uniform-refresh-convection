@@ -49,12 +49,12 @@ function hero(data: StudyData): string {
       <p class="saved-example muted">Saved case ready to open: seed 0, fixed uniform against uniform with refresh, per-beta error from the stored run files.</p>
     </div>
     <figure class="diagram">
-      <svg id="spacetime" viewBox="0 0 320 240" role="img" aria-labelledby="diagram-title diagram-desc">
+      <svg id="spacetime" viewBox="24 4 296 212" role="img" aria-labelledby="diagram-title diagram-desc">
         <title id="diagram-title">Characteristic lines of the convection equation</title>
         <desc id="diagram-desc">Space runs left to right over one period, time runs bottom to top. Each training beta carries the initial wave along a straight line whose slope is beta; larger beta leans further and wraps around the period more often.</desc>
       </svg>
       <figcaption>
-        <span>Characteristics for the five training betas. The wave leaves the bottom edge and travels along each line.</span>
+        <span>Space runs left to right over one period. Time runs bottom to top. The wave starts at the bottom and follows one line for each of the five training betas.</span>
         <span class="play-row"><button type="button" id="play">Play time sweep</button> <button type="button" id="pause">Pause</button> <span id="playstate" class="muted">paused</span></span>
       </figcaption>
     </figure>
@@ -168,8 +168,6 @@ function drawDiagram(svg: SVGSVGElement): (step: number, steps: number) => void 
   });
   parts.push(`<line id="cursor" class="cursor" x1="${L}" x2="${L + pw}" y1="${T + ph}" y2="${T + ph}"/>`);
   parts.push(`<g id="dots"></g>`);
-  parts.push(`<text class="axis" x="${L + pw / 2}" y="${H - 8}" text-anchor="middle">space x over one period</text>`);
-  parts.push(`<text class="axis" x="14" y="${T + ph / 2}" text-anchor="middle" transform="rotate(-90 14 ${T + ph / 2})">time t</text>`);
   svg.insertAdjacentHTML("beforeend", parts.join(""));
   const cursor = svg.querySelector<SVGLineElement>("#cursor")!;
   const dots = svg.querySelector<SVGGElement>("#dots")!;
